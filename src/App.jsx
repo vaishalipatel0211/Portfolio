@@ -174,7 +174,7 @@ function App() {
             <div className="orbit orbit-one" /><div className="orbit orbit-two" />
             <div className="photo-glow">
               <div className="photo-frame">
-                <img src="/images/profile.jpg" alt="Vaishali Patel" onError={(event) => { event.currentTarget.style.display = 'none'; event.currentTarget.nextElementSibling.style.display = 'grid'; }} />
+                <img src={`${import.meta.env.BASE_URL}images/profile.jpg`} alt="Vaishali Patel" onError={(event) => { event.currentTarget.style.display = 'none'; event.currentTarget.nextElementSibling.style.display = 'grid'; }} />
                 <div className="photo-placeholder" aria-hidden="true"><span>VP</span><small>Vaishali Patel</small></div>
               </div>
             </div>
